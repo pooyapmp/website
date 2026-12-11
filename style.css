@@ -314,3 +314,14 @@ a:hover { text-decoration-thickness: 2px; }
   a { color: inherit; }
   .timeline li, .terms div { break-inside: avoid; }
 }
+
+/* Rowing page: story text */
+.main .story h2 { margin-top: 2rem; }
+.main blockquote {
+  margin: 1.25rem 0;
+  padding: 0.1rem 0 0.1rem 1.1rem;
+  border-left: 3px solid var(--rule);
+  font-style: italic;
+}
+.main blockquote p { margin: 0.4rem 0; }
+.main blockquote.signature { font-size: 1.05em; }
